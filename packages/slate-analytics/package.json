@@ -24,7 +24,7 @@
     "chalk": "^2.3.0",
     "inquirer": "^5.0.1",
     "react-dev-utils": "^5.0.0",
-    "uuid": "^3.2.1",
+    "uuid": "^14.0.0",
     "word-wrap": "^1.2.3"
   },
   "devDependencies": {
