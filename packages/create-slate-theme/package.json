@@ -23,7 +23,7 @@
     "fs-extra": "^5.0.0",
     "hosted-git-info": "^2.5.0",
     "semver": "^5.5.0",
-    "uuid": "^3.2.1",
+    "uuid": "^14.0.0",
     "validate-npm-package-name": "^3.0.0"
   }
 }
